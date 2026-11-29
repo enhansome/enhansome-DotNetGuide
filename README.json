@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "MoienTajik",
             "repo": "AspNetCore-Developer-Roadmap",
-            "stars": 19665,
+            "stars": 19667,
             "topics": [
               "asp-net-core",
               "aspnet-core",
@@ -50,7 +50,7 @@
             "open_issues": 290,
             "owner": "dotnet",
             "repo": "csharplang",
-            "stars": 12741,
+            "stars": 12740,
             "topics": [
               "csharp",
               "language-design"
@@ -79,10 +79,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T19:29:54Z",
-                "open_issues": 858,
+                "open_issues": 857,
                 "owner": "continuedev",
                 "repo": "continue",
-                "stars": 36587,
+                "stars": 36592,
                 "topics": [
                   "agent",
                   "ai",
@@ -116,7 +116,7 @@
                 "open_issues": 2,
                 "owner": "phodal",
                 "repo": "github",
-                "stars": 11384,
+                "stars": 11388,
                 "topics": [
                   "book",
                   "books",
@@ -152,7 +152,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-23T14:28:52Z",
-            "open_issues": 120,
+            "open_issues": 123,
             "owner": "YSGStudyHards",
             "repo": "Awesome-Tools",
             "stars": 1226,
@@ -181,7 +181,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-23T14:28:52Z",
-            "open_issues": 120,
+            "open_issues": 123,
             "owner": "YSGStudyHards",
             "repo": "Awesome-Tools",
             "stars": 1226,
@@ -221,7 +221,7 @@
                 "open_issues": 237,
                 "owner": "quozd",
                 "repo": "awesome-dotnet",
-                "stars": 21740,
+                "stars": 21744,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -249,7 +249,7 @@
                 "open_issues": 235,
                 "owner": "thangchung",
                 "repo": "awesome-dotnet-core",
-                "stars": 21468,
+                "stars": 21469,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -340,7 +340,7 @@
                 "open_issues": 68,
                 "owner": "AvaloniaCommunity",
                 "repo": "awesome-avalonia",
-                "stars": 3264,
+                "stars": 3265,
                 "topics": [
                   "avalonia",
                   "avaloniaui",
@@ -368,7 +368,7 @@
                 "open_issues": 8,
                 "owner": "mjebrahimi",
                 "repo": "Awesome-Microservices-DotNet",
-                "stars": 3095,
+                "stars": 3096,
                 "topics": [
                   "asp-net",
                   "asp-net-core",
@@ -405,10 +405,10 @@
                 "language": null,
                 "license": "Unlicense",
                 "last_commit": "2026-11-26T04:22:03Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "insthync",
                 "repo": "awesome-unity3d",
-                "stars": 2754,
+                "stars": 2755,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -455,7 +455,7 @@
                 "open_issues": 6,
                 "owner": "Carlos487",
                 "repo": "awesome-wpf",
-                "stars": 2178,
+                "stars": 2177,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1345,10 +1345,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T19:29:54Z",
-                "open_issues": 858,
+                "open_issues": 857,
                 "owner": "continuedev",
                 "repo": "continue",
-                "stars": 36587,
+                "stars": 36592,
                 "topics": [
                   "agent",
                   "ai",
@@ -1382,7 +1382,7 @@
                 "open_issues": 0,
                 "owner": "holmquistc407",
                 "repo": "ai-tishici",
-                "stars": 965,
+                "stars": 966,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1575,10 +1575,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T07:12:49Z",
-                "open_issues": 151,
+                "open_issues": 152,
                 "owner": "mysql",
                 "repo": "mysql-server",
-                "stars": 12534,
+                "stars": 12535,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1599,7 +1599,7 @@
                 "open_issues": 8,
                 "owner": "jaywcjlove",
                 "repo": "mysql-tutorial",
-                "stars": 4814,
+                "stars": 4815,
                 "topics": [
                   "centos7-mysql",
                   "mariadb-mysql",
@@ -1623,7 +1623,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-24T13:27:17Z",
-                "open_issues": 36,
+                "open_issues": 37,
                 "owner": "shlomi-noach",
                 "repo": "awesome-mysql",
                 "stars": 2619,
@@ -1743,7 +1743,7 @@
                 "open_issues": 7,
                 "owner": "huangzworks",
                 "repo": "annotated_redis_source",
-                "stars": 2312,
+                "stars": 2313,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1796,7 +1796,7 @@
             "open_issues": 647,
             "owner": "donnemartin",
             "repo": "system-design-primer",
-            "stars": 379609,
+            "stars": 379735,
             "topics": [
               "design",
               "design-patterns",
@@ -1831,7 +1831,7 @@
             "open_issues": 71,
             "owner": "ByteByteGoHq",
             "repo": "system-design-101",
-            "stars": 91450,
+            "stars": 91461,
             "topics": [
               "aws",
               "cloud-computing",
@@ -1863,7 +1863,7 @@
             "open_issues": 7,
             "owner": "qiurunze123",
             "repo": "miaosha",
-            "stars": 26552,
+            "stars": 26553,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1944,7 +1944,7 @@
             "open_issues": 179,
             "owner": "CyC2018",
             "repo": "CS-Notes",
-            "stars": 186602,
+            "stars": 186613,
             "topics": [
               "algorithm",
               "computer-science",
@@ -2069,7 +2069,7 @@
                 "open_issues": 29,
                 "owner": "collabnix",
                 "repo": "dockerlabs",
-                "stars": 8042,
+                "stars": 8041,
                 "topics": [
                   "advance",
                   "beginners",
@@ -2110,11 +2110,11 @@
                 "id": 179344069,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T17:38:51Z",
-                "open_issues": 374,
+                "last_commit": "2026-11-29T06:08:02Z",
+                "open_issues": 376,
                 "owner": "woodpecker-ci",
                 "repo": "woodpecker",
-                "stars": 8299,
+                "stars": 8303,
                 "topics": [
                   "automation",
                   "ci",
@@ -2156,7 +2156,7 @@
                 "open_issues": 16,
                 "owner": "github",
                 "repo": "gitignore",
-                "stars": 176475,
+                "stars": 176490,
                 "topics": [
                   "git",
                   "gitignore"
@@ -2180,7 +2180,7 @@
                 "open_issues": 0,
                 "owner": "521xueweihan",
                 "repo": "git-tips",
-                "stars": 15870,
+                "stars": 15872,
                 "topics": [
                   "cheatsheet",
                   "git",
@@ -2289,7 +2289,7 @@
             "open_issues": 54,
             "owner": "mdnice",
             "repo": "markdown-resume",
-            "stars": 1980,
+            "stars": 1981,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2336,7 +2336,7 @@
             "open_issues": 57,
             "owner": "salomonelli",
             "repo": "best-resume-ever",
-            "stars": 16489,
+            "stars": 16486,
             "topics": [
               "cv",
               "javascript",
@@ -2364,7 +2364,7 @@
             "open_issues": 8,
             "owner": "JOYCEQL",
             "repo": "magic-resume",
-            "stars": 11592,
+            "stars": 11598,
             "topics": [
               "ai",
               "deepseek",
@@ -2395,7 +2395,7 @@
             "open_issues": 9,
             "owner": "acmenlei",
             "repo": "codecv",
-            "stars": 1001,
+            "stars": 1002,
             "topics": [
               "editor",
               "markdown",
@@ -2423,7 +2423,7 @@
             "open_issues": 149,
             "owner": "xitanggg",
             "repo": "open-resume",
-            "stars": 8998,
+            "stars": 8999,
             "topics": [
               "nextjs",
               "react",
@@ -2453,7 +2453,7 @@
             "open_issues": 4,
             "owner": "Hacker233",
             "repo": "resume-design",
-            "stars": 4132,
+            "stars": 4134,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2534,7 +2534,7 @@
             "open_issues": 11,
             "owner": "geekcompany",
             "repo": "ResumeSample",
-            "stars": 28382,
+            "stars": 28380,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2580,7 +2580,7 @@
             "open_issues": 18,
             "owner": "geekcompany",
             "repo": "DeerResume",
-            "stars": 3456,
+            "stars": 3454,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2601,7 +2601,7 @@
             "open_issues": 9,
             "owner": "dyweb",
             "repo": "awesome-resume-for-chinese",
-            "stars": 8805,
+            "stars": 8810,
             "topics": [
               "engineer",
               "html",
@@ -2781,7 +2781,7 @@
             "open_issues": 13,
             "owner": "BingyanStudio",
             "repo": "LapisCV",
-            "stars": 5150,
+            "stars": 5152,
             "topics": [
               "obsidian",
               "resume-builder",
@@ -2814,7 +2814,7 @@
             "open_issues": 167,
             "owner": "PKUFlyingPig",
             "repo": "cs-self-learning",
-            "stars": 76909,
+            "stars": 76914,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2861,7 +2861,7 @@
             "open_issues": 51,
             "owner": "fangzesheng",
             "repo": "free-api",
-            "stars": 16305,
+            "stars": 16307,
             "topics": [
               "api",
               "freeapi"
@@ -2885,7 +2885,7 @@
             "open_issues": 40,
             "owner": "jobbole",
             "repo": "awesome-programming-books",
-            "stars": 15623,
+            "stars": 15626,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2926,10 +2926,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-10-27T13:36:06Z",
-            "open_issues": 41,
+            "open_issues": 44,
             "owner": "knowledgefxg",
             "repo": "learning-english",
-            "stars": 5109,
+            "stars": 5128,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2950,7 +2950,7 @@
             "open_issues": 7,
             "owner": "liyupi",
             "repo": "free-programming-resources",
-            "stars": 3826,
+            "stars": 3827,
             "topics": [
               "agents",
               "ai",
@@ -3086,7 +3086,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:12:31.551Z",
+    "last_updated": "2026-11-29T22:14:14.324Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题、面试须知、简历模板、人才招聘、以及自己在学习和工作中的一些微薄见解。希望能和大家一起学习，共同进步。如果本知识库能为您提供帮助，别忘了给予支持哦(关注、点赞、分享)💖。",
@@ -3098,7 +3098,7 @@
       "open_issues": 13,
       "owner": "YSGStudyHards",
       "repo": "DotNetGuide",
-      "stars": 11169,
+      "stars": 11171,
       "topics": [
         "asp-net",
         "aspnet-core",
