@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "MoienTajik",
             "repo": "AspNetCore-Developer-Roadmap",
-            "stars": 19667,
+            "stars": 19669,
             "topics": [
               "asp-net-core",
               "aspnet-core",
@@ -46,11 +46,11 @@
             "id": 75990888,
             "language": "C#",
             "license": null,
-            "last_commit": "2026-11-25T23:55:25Z",
-            "open_issues": 290,
+            "last_commit": "2026-11-30T14:20:24Z",
+            "open_issues": 291,
             "owner": "dotnet",
             "repo": "csharplang",
-            "stars": 12740,
+            "stars": 12744,
             "topics": [
               "csharp",
               "language-design"
@@ -78,11 +78,11 @@
                 "id": 644686905,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T19:29:54Z",
-                "open_issues": 857,
+                "last_commit": "2026-11-29T23:45:12Z",
+                "open_issues": 859,
                 "owner": "continuedev",
                 "repo": "continue",
-                "stars": 36592,
+                "stars": 36594,
                 "topics": [
                   "agent",
                   "ai",
@@ -116,7 +116,7 @@
                 "open_issues": 2,
                 "owner": "phodal",
                 "repo": "github",
-                "stars": 11388,
+                "stars": 11387,
                 "topics": [
                   "book",
                   "books",
@@ -147,15 +147,15 @@
           "repo_info": {
             "archived": false,
             "description": "🛠Awesome Tools，程序员常用高效实用工具、软件资源精选，办公效率提升利器（A Curated Collection of High-Efficiency and Practical Tools and Software Resources for Programmers to Boost Office Productivity）。",
-            "homepage": "https://gitee.com/ysgdaydayup/Awesome-Tools",
+            "homepage": "https://ysgstudyhards.github.io/Awesome-Tools/",
             "id": 789432561,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T14:28:52Z",
-            "open_issues": 123,
+            "last_commit": "2026-11-30T13:31:19Z",
+            "open_issues": 129,
             "owner": "YSGStudyHards",
             "repo": "Awesome-Tools",
-            "stars": 1226,
+            "stars": 1228,
             "topics": [
               "awesome",
               "awesome-macos",
@@ -176,15 +176,15 @@
           "repo_info": {
             "archived": false,
             "description": "🛠Awesome Tools，程序员常用高效实用工具、软件资源精选，办公效率提升利器（A Curated Collection of High-Efficiency and Practical Tools and Software Resources for Programmers to Boost Office Productivity）。",
-            "homepage": "https://gitee.com/ysgdaydayup/Awesome-Tools",
+            "homepage": "https://ysgstudyhards.github.io/Awesome-Tools/",
             "id": 789432561,
-            "language": null,
+            "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T14:28:52Z",
-            "open_issues": 123,
+            "last_commit": "2026-11-30T13:31:19Z",
+            "open_issues": 129,
             "owner": "YSGStudyHards",
             "repo": "Awesome-Tools",
-            "stars": 1226,
+            "stars": 1228,
             "topics": [
               "awesome",
               "awesome-macos",
@@ -218,10 +218,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-03-26T05:16:53Z",
-                "open_issues": 237,
+                "open_issues": 239,
                 "owner": "quozd",
                 "repo": "awesome-dotnet",
-                "stars": 21744,
+                "stars": 21745,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -246,10 +246,10 @@
                 "language": "C#",
                 "license": null,
                 "last_commit": "2026-02-27T03:26:22Z",
-                "open_issues": 235,
+                "open_issues": 236,
                 "owner": "thangchung",
                 "repo": "awesome-dotnet-core",
-                "stars": 21469,
+                "stars": 21471,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -404,8 +404,8 @@
                 "id": 78371780,
                 "language": null,
                 "license": "Unlicense",
-                "last_commit": "2026-11-26T04:22:03Z",
-                "open_issues": 4,
+                "last_commit": "2026-11-30T11:20:36Z",
+                "open_issues": 1,
                 "owner": "insthync",
                 "repo": "awesome-unity3d",
                 "stars": 2755,
@@ -429,7 +429,7 @@
                 "open_issues": 18,
                 "owner": "jsuarezruiz",
                 "repo": "awesome-dotnet-maui",
-                "stars": 2670,
+                "stars": 2671,
                 "topics": [
                   "awesome-list",
                   "dotnet",
@@ -1287,7 +1287,7 @@
                 "open_issues": 73,
                 "owner": "FrontEndGitHub",
                 "repo": "FrontEndGitHub",
-                "stars": 6593,
+                "stars": 6592,
                 "topics": [
                   "frontend",
                   "frontend-map",
@@ -1344,11 +1344,11 @@
                 "id": 644686905,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T19:29:54Z",
-                "open_issues": 857,
+                "last_commit": "2026-11-29T23:45:12Z",
+                "open_issues": 859,
                 "owner": "continuedev",
                 "repo": "continue",
-                "stars": 36592,
+                "stars": 36594,
                 "topics": [
                   "agent",
                   "ai",
@@ -1382,7 +1382,7 @@
                 "open_issues": 0,
                 "owner": "holmquistc407",
                 "repo": "ai-tishici",
-                "stars": 966,
+                "stars": 968,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1416,7 +1416,7 @@
                 "open_issues": 48,
                 "owner": "me115",
                 "repo": "design_patterns",
-                "stars": 7123,
+                "stars": 7121,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1575,10 +1575,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T07:12:49Z",
-                "open_issues": 152,
+                "open_issues": 154,
                 "owner": "mysql",
                 "repo": "mysql-server",
-                "stars": 12535,
+                "stars": 12540,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1626,7 +1626,7 @@
                 "open_issues": 37,
                 "owner": "shlomi-noach",
                 "repo": "awesome-mysql",
-                "stars": 2619,
+                "stars": 2620,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1743,7 +1743,7 @@
                 "open_issues": 7,
                 "owner": "huangzworks",
                 "repo": "annotated_redis_source",
-                "stars": 2313,
+                "stars": 2312,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1796,7 +1796,7 @@
             "open_issues": 647,
             "owner": "donnemartin",
             "repo": "system-design-primer",
-            "stars": 379735,
+            "stars": 379890,
             "topics": [
               "design",
               "design-patterns",
@@ -1831,7 +1831,7 @@
             "open_issues": 71,
             "owner": "ByteByteGoHq",
             "repo": "system-design-101",
-            "stars": 91461,
+            "stars": 91483,
             "topics": [
               "aws",
               "cloud-computing",
@@ -1863,7 +1863,7 @@
             "open_issues": 7,
             "owner": "qiurunze123",
             "repo": "miaosha",
-            "stars": 26553,
+            "stars": 26550,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -1944,7 +1944,7 @@
             "open_issues": 179,
             "owner": "CyC2018",
             "repo": "CS-Notes",
-            "stars": 186613,
+            "stars": 186629,
             "topics": [
               "algorithm",
               "computer-science",
@@ -2066,10 +2066,10 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-09T07:47:11Z",
-                "open_issues": 29,
+                "open_issues": 30,
                 "owner": "collabnix",
                 "repo": "dockerlabs",
-                "stars": 8041,
+                "stars": 8039,
                 "topics": [
                   "advance",
                   "beginners",
@@ -2110,11 +2110,11 @@
                 "id": 179344069,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T06:08:02Z",
-                "open_issues": 376,
+                "last_commit": "2026-11-30T23:35:35Z",
+                "open_issues": 380,
                 "owner": "woodpecker-ci",
                 "repo": "woodpecker",
-                "stars": 8303,
+                "stars": 8305,
                 "topics": [
                   "automation",
                   "ci",
@@ -2153,10 +2153,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-24T22:37:32Z",
-                "open_issues": 16,
+                "open_issues": 18,
                 "owner": "github",
                 "repo": "gitignore",
-                "stars": 176490,
+                "stars": 176498,
                 "topics": [
                   "git",
                   "gitignore"
@@ -2364,7 +2364,7 @@
             "open_issues": 8,
             "owner": "JOYCEQL",
             "repo": "magic-resume",
-            "stars": 11598,
+            "stars": 11615,
             "topics": [
               "ai",
               "deepseek",
@@ -2395,7 +2395,7 @@
             "open_issues": 9,
             "owner": "acmenlei",
             "repo": "codecv",
-            "stars": 1002,
+            "stars": 1003,
             "topics": [
               "editor",
               "markdown",
@@ -2423,7 +2423,7 @@
             "open_issues": 149,
             "owner": "xitanggg",
             "repo": "open-resume",
-            "stars": 8999,
+            "stars": 9001,
             "topics": [
               "nextjs",
               "react",
@@ -2453,7 +2453,7 @@
             "open_issues": 4,
             "owner": "Hacker233",
             "repo": "resume-design",
-            "stars": 4134,
+            "stars": 4133,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2534,7 +2534,7 @@
             "open_issues": 11,
             "owner": "geekcompany",
             "repo": "ResumeSample",
-            "stars": 28380,
+            "stars": 28381,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2601,7 +2601,7 @@
             "open_issues": 9,
             "owner": "dyweb",
             "repo": "awesome-resume-for-chinese",
-            "stars": 8810,
+            "stars": 8812,
             "topics": [
               "engineer",
               "html",
@@ -2628,7 +2628,7 @@
             "open_issues": 0,
             "owner": "youngyangyang04",
             "repo": "Markdown-Resume-Template",
-            "stars": 1056,
+            "stars": 1057,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2736,7 +2736,7 @@
             "open_issues": 3,
             "owner": "yuezih",
             "repo": "King-of-Pigeon",
-            "stars": 2303,
+            "stars": 2304,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2781,7 +2781,7 @@
             "open_issues": 13,
             "owner": "BingyanStudio",
             "repo": "LapisCV",
-            "stars": 5152,
+            "stars": 5155,
             "topics": [
               "obsidian",
               "resume-builder",
@@ -2814,7 +2814,7 @@
             "open_issues": 167,
             "owner": "PKUFlyingPig",
             "repo": "cs-self-learning",
-            "stars": 76914,
+            "stars": 76928,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2835,7 +2835,7 @@
             "open_issues": 141,
             "owner": "shimohq",
             "repo": "chinese-programmer-wrong-pronunciation",
-            "stars": 23375,
+            "stars": 23374,
             "topics": [
               "chinese-programmers",
               "documentation",
@@ -2885,7 +2885,7 @@
             "open_issues": 40,
             "owner": "jobbole",
             "repo": "awesome-programming-books",
-            "stars": 15626,
+            "stars": 15625,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2929,7 +2929,7 @@
             "open_issues": 44,
             "owner": "knowledgefxg",
             "repo": "learning-english",
-            "stars": 5128,
+            "stars": 5141,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:00.840Z"
@@ -2950,7 +2950,7 @@
             "open_issues": 7,
             "owner": "liyupi",
             "repo": "free-programming-resources",
-            "stars": 3827,
+            "stars": 3829,
             "topics": [
               "agents",
               "ai",
@@ -3086,19 +3086,19 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:14:14.324Z",
+    "last_updated": "2026-12-01T05:59:59.587Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题、面试须知、简历模板、人才招聘、以及自己在学习和工作中的一些微薄见解。希望能和大家一起学习，共同进步。如果本知识库能为您提供帮助，别忘了给予支持哦(关注、点赞、分享)💖。",
-      "homepage": "https://www.yuque.com/ysgstudyhard/da6e0c",
+      "homepage": "https://ysgstudyhards.github.io/DotNetGuide/",
       "id": 302375024,
       "language": "C#",
       "license": "MIT",
-      "last_commit": "2026-11-23T02:55:38Z",
+      "last_commit": "2026-11-30T13:30:21Z",
       "open_issues": 13,
       "owner": "YSGStudyHards",
       "repo": "DotNetGuide",
-      "stars": 11171,
+      "stars": 11175,
       "topics": [
         "asp-net",
         "aspnet-core",
@@ -3122,7 +3122,7 @@
         "wpf"
       ]
     },
-    "original_repository_sha": "8dddd071562d6e44dd2e2e50dfe93ff6d677ea7a",
+    "original_repository_sha": "e089fb6f5062be9a93bd477fe7d0248554550ec9",
     "enhanced_repository": "enhansome/enhansome-DotNetGuide",
     "enhanced_repository_description": null,
     "title": "Awesome 🌈C#/.NET/.NET Core学习、工作、面试指南 with stars"
